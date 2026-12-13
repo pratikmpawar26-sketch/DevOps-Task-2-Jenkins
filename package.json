@@ -1,0 +1,22 @@
+{
+  "name": "devops-task-2-jenkins",
+  "version": "1.0.0",
+  "description": "Simple Jenkins CI/CD Pipeline using Docker",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --check app.js",
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pratikmpawar26-sketch/DevOps-Task-2-Jenkins.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pratikmpawar26-sketch/DevOps-Task-2-Jenkins/issues"
+  },
+  "homepage": "https://github.com/pratikmpawar26-sketch/DevOps-Task-2-Jenkins#readme"
+}
