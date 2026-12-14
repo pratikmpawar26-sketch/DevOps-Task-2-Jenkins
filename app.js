@@ -1,4 +1,3 @@
-cat > app.js <<'EOF'
 const http = require('http');
 
 const PORT = process.env.PORT || 3000;
@@ -20,4 +19,3 @@ const server = http.createServer((req, res) => {
 server.listen(PORT, '0.0.0.0', () => {
     console.log(`Server running on port ${PORT}`);
 });
-EOF
